@@ -1,0 +1,163 @@
+# ============================================================================
+# LISTA DE BLOQUEO - TELEMETRÍA ZTE/NUBIA/TENCENT/GOOGLE
+# Para agregar a /system/etc/hosts (requiere root)
+# Formato: 127.0.0.1 dominio.ejemplo.com
+# ============================================================================
+
+# ============================================================================
+# TELEMETRÍA ZTE/NUBIA
+# ============================================================================
+127.0.0.1 ztems.zte.com.cn
+127.0.0.1 upgrade.zte.com.cn
+127.0.0.1 fota.zte.com.cn
+127.0.0.1 zdm.zte.com.cn
+127.0.0.1 ztedm.zte.com.cn
+127.0.0.1 analytics.zte.com.cn
+127.0.0.1 stat.zte.com.cn
+127.0.0.1 update.zte.com.cn
+127.0.0.1 cloud.zte.com.cn
+127.0.0.1 push.zte.com.cn
+127.0.0.1 log.zte.com.cn
+127.0.0.1 trace.zte.com.cn
+127.0.0.1 feedback.zte.com.cn
+127.0.0.1 report.zte.com.cn
+127.0.0.1 nubia.cn
+127.0.0.1 www.nubia.cn
+127.0.0.1 api.nubia.cn
+127.0.0.1 cloud.nubia.cn
+127.0.0.1 push.nubia.cn
+127.0.0.1 upgrade.nubia.cn
+127.0.0.1 fota.nubia.cn
+127.0.0.1 analytics.nubia.cn
+127.0.0.1 log.nubia.cn
+127.0.0.1 stat.nubia.cn
+127.0.0.1 redmagic.gg
+127.0.0.1 api.redmagic.gg
+127.0.0.1 update.redmagic.gg
+127.0.0.1 analytics.redmagic.gg
+
+# ============================================================================
+# TENCENT (WeChat, QQ, Cloud, Analytics)
+# ============================================================================
+127.0.0.1 analytics.tencent.com
+127.0.0.1 pingma.qq.com
+127.0.0.1 pingtcss.qq.com
+127.0.0.1 report.qq.com
+127.0.0.1 btrace.qq.com
+127.0.0.1 mtrace.qq.com
+127.0.0.1 rqd.qq.com
+127.0.0.1 monitor.qq.com
+127.0.0.1 stat.m.jd.com
+127.0.0.1 pingjs.qq.com
+127.0.0.1 aegis.qq.com
+127.0.0.1 tpns.tencent.com
+127.0.0.1 tpns.qq.com
+127.0.0.1 wspeed.qq.com
+127.0.0.1 oth.eve.mdt.qq.com
+127.0.0.1 otheve.beacon.qq.com
+127.0.0.1 oth.str.mdt.qq.com
+127.0.0.1 mazu.m.qq.com
+127.0.0.1 h.trace.qq.com
+127.0.0.1 tpush.html5.qq.com
+127.0.0.1 soter.qq.com
+127.0.0.1 api.soter.qq.com
+127.0.0.1 cloud.soter.qq.com
+127.0.0.1 tencent-cloud.com
+127.0.0.1 beacon.qq.com
+127.0.0.1 beacon.tingyun.com
+
+# ============================================================================
+# QUALCOMM TELEMETRÍA
+# ============================================================================
+127.0.0.1 izatcloud.net
+127.0.0.1 api.izatcloud.net
+127.0.0.1 xtrapath1.izatcloud.net
+127.0.0.1 xtrapath2.izatcloud.net
+127.0.0.1 xtrapath3.izatcloud.net
+127.0.0.1 qualcomm.com
+127.0.0.1 analytics.qualcomm.com
+
+# ============================================================================
+# OTROS SERVICIOS DE TELEMETRÍA COMUNES
+# ============================================================================
+127.0.0.1 crashlytics.com
+127.0.0.1 settings.crashlytics.com
+127.0.0.1 e.crashlytics.com
+127.0.0.1 fabric.io
+127.0.0.1 api.fabric.io
+127.0.0.1 flurry.com
+127.0.0.1 data.flurry.com
+127.0.0.1 adjust.com
+127.0.0.1 app.adjust.com
+127.0.0.1 umeng.com
+127.0.0.1 alog.umeng.com
+127.0.0.1 baidu.com
+127.0.0.1 hm.baidu.com
+127.0.0.1 hmma.baidu.com
+127.0.0.1 mobads.baidu.com
+
+# ============================================================================
+# NOTAS IMPORTANTES:
+# ============================================================================
+# 
+# INSTALACIÓN (REQUIERE ROOT):
+# 1. Haz backup del hosts original:
+#    adb shell "su -c 'cp /system/etc/hosts /sdcard/hosts.backup'"
+#
+# 2. Remonta /system como escritura:
+#    adb shell "su -c 'mount -o remount,rw /system'"
+#
+# 3. Agrega las líneas a /system/etc/hosts:
+#    adb push bloqueo.txt /sdcard/
+#    adb shell "su -c 'cat /sdcard/bloqueo.txt >> /system/etc/hosts'"
+#
+# 4. Remonta /system como solo lectura:
+#    adb shell "su -c 'mount -o remount,ro /system'"
+#
+# 5. Reinicia el dispositivo
+#
+# ============================================================================
+# ALTERNATIVA RECOMENDADA: AFWall+ / NetGuard
+# ============================================================================
+# 
+# En lugar de modificar hosts, usa apps de firewall (no requieren modificar sistema):
+# 
+# • AFWall+ (requiere root) - Bloqueo por app con iptables
+# • NetGuard (no requiere root) - Firewall por VPN local
+# • AdAway (requiere root) - Gestión automática de hosts
+# • Blokada - Firewall DNS sin root
+#
+# Ventajas:
+# - No modificas archivos del sistema
+# - Puedes activar/desactivar sin reiniciar
+# - Control granular por app
+# - Logs de conexiones bloqueadas
+#
+# ============================================================================
+# APPS A BLOQUEAR CON FIREWALL (si usas AFWall+/NetGuard):
+# ============================================================================
+#
+# com.zte.zdmdaemon (ZTE Device Manager)
+# com.zte.zdm.omacp (ZTE OMA CP)
+# com.zte.zbackup.platservice (ZTE Backup)
+# com.tencent.soter.soterserver (Tencent Soter)
+# com.qualcomm.qti.services.systemhelper (Qualcomm Helper)
+# com.google.android.gms (Google Play Services) - ¡Cuidado! Rompe muchas apps
+# cn.nubia.* (Apps Nubia que no uses)
+#
+# ============================================================================
+# IMPORTANTE:
+# ============================================================================
+#
+# ⚠️  Bloquear telemetría puede causar:
+#    - OTA updates dejarán de funcionar
+#    - Algunas apps pueden crashear
+#    - Servicios en la nube no funcionarán
+#    - Problemas de sincronización
+#
+# ✅  Recomendación:
+#    - Usa NetGuard o AFWall+ en lugar de modificar hosts
+#    - Bloquea solo lo necesario
+#    - Monitorea logs para detectar problemas
+#
+# ============================================================================
