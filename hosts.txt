@@ -1,0 +1,25 @@
+# Bloqueo Telemetria China ZTE/Nubia
+0.0.0.0 dspapplog.nubia.com
+0.0.0.0 dspdeveloperrtd.nubia.com
+0.0.0.0 heartyservice.ztems.com
+0.0.0.0 mobile.ztems.com
+0.0.0.0 nubia.com.cn
+0.0.0.0 proxy.zte.com.cn
+0.0.0.0 sspapi.nubia.com
+0.0.0.0 ui.nubia.cn
+0.0.0.0 www.myzte.cn
+0.0.0.0 zte.com.cn
+0.0.0.0 analytics.map.qq.com
+0.0.0.0 api-data.nubia.com
+0.0.0.0 conf.ztems.com
+0.0.0.0 fb.ztems.com
+0.0.0.0 appuppost.ztems.com
+0.0.0.0 au-test.ztems.com
+0.0.0.0 m.ztems.com
+0.0.0.0 pushconn.ztems.com
+0.0.0.0 aliyun-inc.com
+0.0.0.0 oss-cn-hangzhou.aliyuncs.com
+0.0.0.0 www.toutiaopage.com
+0.0.0.0 www.chengzijianzhan.com
+0.0.0.0 flipboard.cn
+0.0.0.0 lezhi.com
